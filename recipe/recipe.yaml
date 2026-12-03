@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "0.31.0"
+  version: "0.33.0"
 
 package:
   name: wsidicomizer
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/wsidicomizer/wsidicomizer-${{ version }}.tar.gz
-  sha256: 31bd819749142ebda5c2bc1fbbdcff23c5620ebe860eba035fe71fe5b6e93c07
+  sha256: 20de17f9e17e0053367d30740f2256b4806172444439f128ef6939768d47eb8e
 
 build:
   number: 0
@@ -27,13 +27,14 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - wsidicom <0.37.0,>=0.36.1
-    - opentile <0.27.0,>=0.26.0
+    - wsidicom >=0.38.0,<0.39.0
+    - opentile >=0.28.0,<0.29.0
     - numpy >=1.22.0
     - pydicom >=3.0.0
-    - czifile >=2026.3.12
+    - czifile >=2026.11.12
     - tiffslide >=4.0.0,<5.0.0
     - click >=8.3.0,<9.0.0
+    - universal-pathlib >=0.3.0,<1.0.0
 
 tests:
   - python:
