@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "0.31.0"
+  version: "0.34.0"
 
 package:
   name: wsidicomizer
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/wsidicomizer/wsidicomizer-${{ version }}.tar.gz
-  sha256: 31bd819749142ebda5c2bc1fbbdcff23c5620ebe860eba035fe71fe5b6e93c07
+  sha256: 42a3b1215a7a7f9fd608740e85e6c5a83d15d35607cfc9c9261ef4080abfe7ca
 
 build:
   number: 0
